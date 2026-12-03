@@ -34,6 +34,7 @@ The libraries are installed straight from GitHub (`npm i github:forjoa/<name>`) 
 npm install
 npm run dev     # http://localhost:5173
 npm test        # simulation helpers: history validity, SSE split frames, fake providers
+npm run e2e     # Playwright: every demo in a real browser (after npm run build)
 npm run build
 ```
 
