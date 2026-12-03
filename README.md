@@ -8,6 +8,8 @@ Interactive demos of small, tested TypeScript libraries for the unglamorous part
 Everything runs in the browser; an optional free [OpenRouter](https://openrouter.ai/keys) key (kept in
 localStorage, sent only to OpenRouter) switches the streaming and eval demos to live free models.
 
+![convo-trim demo: naive slicing produces a history the API rejects, trim() keeps it valid](docs/trim.png)
+
 | Demo | Library | What you can try |
 |---|---|---|
 | Prompt-injection guard | [prompt-guard](https://github.com/forjoa/prompt-guard) | Paste a poisoned page or email, see which rules fire and what the model receives |
@@ -18,6 +20,11 @@ localStorage, sent only to OpenRouter) switches the streaming and eval demos to 
 | Agent tools | [agent-tools](https://github.com/forjoa/agent-tools) | Invalid input, unknown tools, exceptions and timeouts all become `tool_result`s |
 | Prompt evals | [llm-eval-kit](https://github.com/forjoa/llm-eval-kit) | Two system prompts graded on the same cases, with a regression diff |
 | Offline queue | [rn-offline-queue](https://github.com/forjoa/rn-offline-queue) | Go offline, queue jobs, reload, go online: persisted FIFO with backoff and dead letters |
+
+<p>
+  <img src="docs/guard.png" width="49%" alt="prompt-guard demo" />
+  <img src="docs/json.png" width="49%" alt="llm-json demo" />
+</p>
 
 The libraries are installed straight from GitHub (`npm i github:forjoa/<name>`) and ship TypeScript sources.
 
