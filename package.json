@@ -1,0 +1,36 @@
+{
+  "name": "llm-toolkit-playground",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "agent-tools": "github:forjoa/agent-tools",
+    "convo-trim": "github:forjoa/convo-trim",
+    "llm-eval-kit": "github:forjoa/llm-eval-kit",
+    "llm-json": "github:forjoa/llm-json",
+    "llm-resilience": "github:forjoa/llm-resilience",
+    "prompt-guard": "github:forjoa/prompt-guard",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rn-offline-queue": "github:forjoa/rn-offline-queue",
+    "stream-lines": "github:forjoa/stream-lines",
+    "use-streaming-text": "github:forjoa/use-streaming-text",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
