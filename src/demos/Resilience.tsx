@@ -56,10 +56,10 @@ export function ResilienceDemo() {
   return (
     <div>
       <div className="row">
-        <label className="label">Primary failure rate {Math.round(primaryFail * 100)}%</label>
-        <input type="range" min={0} max={1} step={0.05} value={primaryFail} onChange={(e) => setPrimaryFail(Number(e.target.value))} />
-        <label className="label">Backup failure rate {Math.round(backupFail * 100)}%</label>
-        <input type="range" min={0} max={1} step={0.05} value={backupFail} onChange={(e) => setBackupFail(Number(e.target.value))} />
+        <label className="label" htmlFor="primary-fail">Primary failure rate {Math.round(primaryFail * 100)}%</label>
+        <input id="primary-fail" type="range" min={0} max={1} step={0.05} value={primaryFail} onChange={(e) => setPrimaryFail(Number(e.target.value))} />
+        <label className="label" htmlFor="backup-fail">Backup failure rate {Math.round(backupFail * 100)}%</label>
+        <input id="backup-fail" type="range" min={0} max={1} step={0.05} value={backupFail} onChange={(e) => setBackupFail(Number(e.target.value))} />
       </div>
       <div className="row">
         <button className="primary inline" disabled={running} onClick={() => run(1)}>

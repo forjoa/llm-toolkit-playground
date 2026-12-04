@@ -49,8 +49,8 @@ export function JsonDemo() {
             </button>
           ))}
         </div>
-        <label className="label">Raw model output</label>
-        <textarea className="area mono" rows={11} value={text} onChange={(e) => setText(e.target.value)} />
+        <label className="label" htmlFor="json-raw">Raw model output</label>
+        <textarea id="json-raw" className="area mono" rows={11} value={text} onChange={(e) => setText(e.target.value)} />
         <p className="small">
           <code>JSON.parse</code>: {naive === "ok" ? <span className="pill ok">ok</span> : <span className="pill high">{naive}</span>}
         </p>

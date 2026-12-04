@@ -70,8 +70,8 @@ export function ToolsDemo() {
   return (
     <div className="two">
       <div>
-        <label className="label">Tool calls from one assistant turn (edit them)</label>
-        <textarea className="area mono" rows={12} value={calls} onChange={(e) => setCalls(e.target.value)} />
+        <label className="label" htmlFor="tool-calls">Tool calls from one assistant turn (edit them)</label>
+        <textarea id="tool-calls" className="area mono" rows={12} value={calls} onChange={(e) => setCalls(e.target.value)} />
         <button className="primary" disabled={running} onClick={run}>
           {running ? "Running in parallel…" : "runToolCalls()"}
         </button>

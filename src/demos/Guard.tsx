@@ -28,8 +28,8 @@ export function GuardDemo() {
             </button>
           ))}
         </div>
-        <label className="label">Untrusted content (a tool result, web page, email…)</label>
-        <textarea className="area" rows={10} value={text} onChange={(e) => setText(e.target.value)} />
+        <label className="label" htmlFor="guard-input">Untrusted content (a tool result, web page, email…)</label>
+        <textarea id="guard-input" className="area" rows={10} value={text} onChange={(e) => setText(e.target.value)} />
         <p className="muted small">Edit it: the scan reruns on every keystroke. Try hiding an instruction or adding a zero-width character.</p>
       </div>
       <div>

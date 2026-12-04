@@ -35,8 +35,8 @@ export function TrimDemo() {
   return (
     <div>
       <div className="row">
-        <label className="label">Token budget: {budget}</label>
-        <input type="range" min={80} max={total} value={budget} onChange={(e) => setBudget(Number(e.target.value))} />
+        <label className="label" htmlFor="trim-budget">Token budget: {budget}</label>
+        <input id="trim-budget" type="range" min={80} max={total} value={budget} onChange={(e) => setBudget(Number(e.target.value))} />
         <span className="muted small">full history ≈ {total} tokens, {history.length} messages</span>
         <label className="small">
           <input type="checkbox" checked={keepFirst === 1} onChange={(e) => setKeepFirst(e.target.checked ? 1 : 0)} /> pin the task message

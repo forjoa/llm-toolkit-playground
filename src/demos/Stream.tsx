@@ -73,7 +73,7 @@ export function StreamDemo() {
         </button>
         <span className="muted small">{frames} SSE events parsed</span>
       </div>
-      {source === "openrouter" && <input className="input" value={prompt} onChange={(e) => setPrompt(e.target.value)} />}
+      {source === "openrouter" && <input className="input" aria-label="Prompt" value={prompt} onChange={(e) => setPrompt(e.target.value)} />}
       {error && <p className="error">{error}</p>}
       <div className="two">
         <div>
