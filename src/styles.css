@@ -108,3 +108,7 @@ code, pre, .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
 @keyframes blink { 50% { opacity: 0; } }
 input[type="range"] { accent-color: var(--accent); min-width: 180px; }
 details summary { cursor: pointer; font-size: 13px; font-weight: 600; margin-top: 12px; }
+.usage h2 { font-size: 16px; margin: 0 0 10px; }
+.usage-head { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.usage-head code { font-size: 13px; color: var(--muted); }
+.usage .code { max-height: none; }

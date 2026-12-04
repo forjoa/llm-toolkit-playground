@@ -8,6 +8,7 @@ import { StreamDemo } from "./demos/Stream.tsx";
 import { ToolsDemo } from "./demos/Tools.tsx";
 import { TrimDemo } from "./demos/Trim.tsx";
 import { useOpenRouterKey } from "./key.ts";
+import { SNIPPETS } from "./snippets.ts";
 
 interface Demo {
   id: string;
@@ -16,6 +17,7 @@ interface Demo {
   pitch: string;
   Component: ComponentType;
 }
+
 
 export const DEMOS: Demo[] = [
   { id: "guard", lib: "prompt-guard", title: "Prompt-injection guard", pitch: "Flag and fence instructions hidden in tool results, web pages and emails before your agent reads them.", Component: GuardDemo },
@@ -89,7 +91,37 @@ export function App() {
         <section className="card">
           <demo.Component key={demo.id} />
         </section>
+        <Usage libs={demo.lib.split(" + ")} />
       </main>
     </div>
+  );
+}
+
+function Usage({ libs }: { libs: string[] }) {
+  const [copied, setCopied] = useState<string | null>(null);
+  return (
+    <section className="card usage">
+      <h2>Use it in your app</h2>
+      {libs.map((lib) => (
+        <div key={lib}>
+          <div className="usage-head">
+            <code>{lib}</code>
+            <button
+              className="chip"
+              onClick={() => {
+                void navigator.clipboard?.writeText(SNIPPETS[lib] ?? "").then(() => {
+                  setCopied(lib);
+                  setTimeout(() => setCopied(null), 1500);
+                });
+              }}
+            >
+              {copied === lib ? "Copied" : "Copy"}
+            </button>
+          </div>
+          <pre className="code">{SNIPPETS[lib]}</pre>
+        </div>
+      ))}
+      <p className="muted small">From each library's README. Install with the command at the top of the page.</p>
+    </section>
   );
 }
